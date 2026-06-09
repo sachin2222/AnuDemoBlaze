@@ -1,0 +1,373 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-test;valid-login-test",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Valid Login Test",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 782476000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user is on demo Blaze Application",
+            "match": {
+              "location": "src\\LoginSteps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1984906400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user enters username \"anu600\" and passsword \"anu@1234\"",
+            "match": {
+              "location": "src\\LoginSteps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 277232199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "user clicks on login Button",
+            "match": {
+              "location": "src\\LoginSteps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 287092599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "user should see its Name \"anu600\" with welcome title",
+            "match": {
+              "location": "src\\LoginSteps.js:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2728838899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 419510900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke",
+            "line": 1
+          },
+          {
+            "name": "@ValidLogin",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-test;invalid-login-test",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "InValid Login Test",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 754743500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user is on demo Blaze Application",
+            "match": {
+              "location": "src\\LoginSteps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1197448800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "user enters username \"anu600\" and passsword \"anu@1234\"",
+            "match": {
+              "location": "src\\LoginSteps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 235940000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "user clicks on login Button and user should see warning alert popup with message \"User does not exist.\"",
+            "match": {
+              "location": "src\\LoginSteps.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 288954200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 374536900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke",
+            "line": 1
+          },
+          {
+            "name": "@InvalidLogin",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-test",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Login Test",
+    "tags": [
+      {
+        "name": "@Smoke",
+        "line": 1
+      }
+    ],
+    "uri": "features\\Login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "signup;user-registartion-successfully",
+        "keyword": "Scenario",
+        "line": 5,
+        "name": "User Registartion successfully",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 693691699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on demo Blaze Application",
+            "match": {
+              "location": "src\\LoginSteps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1957861399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user clicks on signup button on Home Page",
+            "match": {
+              "location": "src\\Signup.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 60398699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user enters username \"sachin7000\" and passsword \"anu@1234\" on signup window",
+            "match": {
+              "location": "src\\Signup.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 185525499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "user clicks on signup Button and user should see message \"Sign up successful.\"",
+            "match": {
+              "location": "src\\Signup.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 286172800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 511048999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke",
+            "line": 1
+          },
+          {
+            "name": "@ValidUserSignup",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "signup;user-registartion-of-existing-user",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "User Registartion of existing user",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 860533999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 14,
+            "name": "user is on demo Blaze Application",
+            "match": {
+              "location": "src\\LoginSteps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2442619999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "user clicks on signup button on Home Page",
+            "match": {
+              "location": "src\\Signup.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46718899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "user enters username \"sachin700\" and passsword \"anu@1234\" on signup window",
+            "match": {
+              "location": "src\\Signup.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173895100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "user clicks on signup Button and user should see message \"This user already exist.\"",
+            "match": {
+              "location": "src\\Signup.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 294241200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 388680000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke",
+            "line": 1
+          },
+          {
+            "name": "@ExistingUserSignup",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "signup",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "SignUp",
+    "tags": [
+      {
+        "name": "@Smoke",
+        "line": 1
+      }
+    ],
+    "uri": "features\\Signup.feature"
+  }
+]
